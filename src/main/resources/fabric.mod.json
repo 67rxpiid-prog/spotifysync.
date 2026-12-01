@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "spotifysync",
+  "version": "${version}",
+  "name": "SpotifySync",
+  "description": "Shows synced Spotify lyrics floating in the world, with arrow-key playback controls.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.spotifysync.SpotifySyncClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
